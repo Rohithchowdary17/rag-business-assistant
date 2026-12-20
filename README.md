@@ -1,5 +1,7 @@
 # Operations Knowledge Assistant — RAG Business Document Q&A (Embeddings + FAISS + Hybrid Retrieval)
 
+**Live demo:** https://operations-knowledge-assistant.streamlit.app/
+
 A retrieval-augmented generation (RAG) assistant that answers employee
 questions about business operations policies and procedures — demand
 planning SOPs, procurement policy, UAT process guides, KPI handbooks,
