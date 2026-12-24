@@ -2,6 +2,10 @@
 
 **Live demo:** https://operations-knowledge-assistant.streamlit.app/
 
+![Cited answer](docs/screenshots/01-cited-answer.png)
+![Home](docs/screenshots/02-home.png)
+![Fallback](docs/screenshots/03-fallback.png)
+
 A retrieval-augmented generation (RAG) assistant that answers employee
 questions about business operations policies and procedures — demand
 planning SOPs, procurement policy, UAT process guides, KPI handbooks,
@@ -176,6 +180,7 @@ rag-business-assistant/
 │   ├── eval_questions.json       # 25 in-scope + 5 out-of-scope questions
 │   └── eval_paraphrases.json     # 12 paraphrased questions
 ├── docs/
+│   ├── screenshots/                # app screenshots (cited answer, home, fallback)
 │   ├── project-brief.md          # problem, users, stories, success measures
 │   └── requirements.md           # BA artifacts: FR/NFR, KPIs, acceptance
 ├── src/
